@@ -1,0 +1,119 @@
+{
+  "seo": {
+    "defaultTitle": "Smart Industries | IA y Software para Vender Más",
+    "defaultDescription": "Implementamos soluciones de software e inteligencia artificial para automotrices, retail y salud que aumentan tus ventas en 30 días."
+  },
+  "nav": {
+    "home": "Inicio",
+    "solutions": "Soluciones",
+    "cases": "Casos de Éxito",
+    "products": "Productos IA",
+    "ai_lab": "AI Lab",
+    "resources": "Recursos",
+    "partners": "Partners",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "login": "Ingresar",
+    "back_to_home": "Volver al inicio"
+  },
+  "hero": {
+    "title": "IA y software listo para vender más en 30 días",
+    "subtitle": "Automatiza procesos, optimiza conversiones y escala tu negocio con tecnología de punta. Diseñado para automotrices, retail y salud.",
+    "cta_demo": "Solicitar Demo",
+    "cta_simulator": "Probar Simulador"
+  },
+  "contactForm": {
+    "name": "Nombre",
+    "namePlaceholder": "Tu nombre completo",
+    "email": "Email",
+    "emailPlaceholder": "tu@email.com",
+    "phone": "Teléfono (Opcional)",
+    "message": "Mensaje",
+    "messagePlaceholder": "Cuéntanos cómo podemos ayudarte...",
+    "submit": "Enviar Mensaje",
+    "success": "¡Mensaje enviado! Nos pondremos en contacto pronto.",
+    "error": "Error al enviar. Intenta de nuevo."
+  },
+  "leadForm": {
+    "name": "Nombre",
+    "phone": "Teléfono",
+    "note": "Nota (Opcional)",
+    "submit": "Solicitar Información",
+    "success": "¡Gracias! Un especialista se pondrá en contacto.",
+    "error": "Hubo un problema. Por favor, intenta de nuevo."
+  },
+  "validation": {
+    "name_required": "Ingresa tu nombre",
+    "email_required": "Email es requerido",
+    "email_invalid": "Ingresa un email válido",
+    "message_required": "El mensaje no puede estar vacío",
+    "message_min": "Sé más específico por favor (mín. 10 caracteres)"
+  },
+  "chatbot": {
+    "title": "Asistente IA",
+    "greeting": "¡Hola! Soy el asistente virtual de Smart Industries. ¿Cómo puedo ayudarte hoy?",
+    "placeholder": "Escribe tu pregunta...",
+    "typing": "Escribiendo...",
+    "error": "Lo siento, estoy teniendo problemas para conectar. Por favor, intenta de nuevo más tarde."
+  },
+  "ai_lab": {
+    "title": "Laboratorio de IA",
+    "description": "Experimenta con nuestras herramientas de IA generativa de última generación.",
+    "image_generation": {
+      "tab_title": "Generador de Imágenes",
+      "title": "Generador de Imágenes AI",
+      "description": "Describe la imagen que quieres crear. Sé tan detallado como quieras.",
+      "placeholder": "Ej: Un astronauta montando un caballo en Marte, fotorrealista.",
+      "button": "Generar",
+      "generating": "Generando..."
+    },
+    "image_editor": {
+      "tab_title": "Editor de Imágenes",
+      "title": "Editor de Imágenes AI",
+      "description": "Sube una imagen y dile a la IA cómo quieres editarla.",
+      "upload_prompt": "Haz clic para subir o arrastra una imagen",
+      "edit_placeholder": "Ej: Añade un filtro retro, cambia el cielo a un atardecer.",
+      "button": "Editar",
+      "editing": "Editando..."
+    },
+    "video_generation": {
+      "tab_title": "Generador de Videos",
+      "title": "Generador de Videos AI",
+      "description": "Sube una imagen inicial y describe la escena para generar un video corto.",
+      "upload_prompt": "Sube una imagen para empezar",
+      "prompt_placeholder": "Ej: Un holograma de neón de un gato conduciendo a toda velocidad.",
+      "aspect_ratio": "Relación de Aspecto",
+      "button": "Generar Video",
+      "generating": "Generando video...",
+      "api_key_prompt": "La generación de video requiere un API Key de proyecto con facturación habilitada.",
+      "select_api_key_button": "Seleccionar API Key",
+      "billing_link_text": "Aprende más sobre facturación aquí.",
+      "generating_message": "El proceso puede tardar varios minutos. ¡Por favor, ten paciencia!",
+      "status_checking": "Consultando estado..."
+    },
+    "live_conversation": {
+      "tab_title": "Conversación en Vivo",
+      "title": "Conversación con IA en Vivo",
+      "description": "Habla directamente con nuestro asistente de IA en tiempo real. Presiona 'Empezar' y habla en tu micrófono.",
+      "start_button": "Empezar Conversación",
+      "stop_button": "Detener Conversación",
+      "status_listening": "Escuchando...",
+      "status_connecting": "Conectando...",
+      "status_error": "Error de conexión."
+    },
+    "grounded_search": {
+      "tab_title": "Búsqueda Inteligente",
+      "title": "Búsqueda con Grounding",
+      "description": "Haz preguntas sobre eventos actuales o lugares cercanos para obtener respuestas precisas y actualizadas.",
+      "placeholder": "¿Quién ganó el último torneo de la Champions League?",
+      "button": "Buscar",
+      "searching": "Buscando...",
+      "use_location": "Usar mi ubicación actual para resultados locales",
+      "sources": "Fuentes:"
+    },
+    "common": {
+      "error_title": "Error",
+      "error_message": "Algo salió mal. Por favor, inténtalo de nuevo."
+    }
+  }
+}

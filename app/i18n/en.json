@@ -1,0 +1,119 @@
+{
+  "seo": {
+    "defaultTitle": "Smart Industries | AI & Software to Sell More",
+    "defaultDescription": "We implement software and artificial intelligence solutions for automotive, retail, and health that increase your sales in 30 days."
+  },
+  "nav": {
+    "home": "Home",
+    "solutions": "Solutions",
+    "cases": "Success Stories",
+    "products": "AI Products",
+    "ai_lab": "AI Lab",
+    "resources": "Resources",
+    "partners": "Partners",
+    "about": "About Us",
+    "contact": "Contact",
+    "login": "Login",
+    "back_to_home": "Back to home"
+  },
+  "hero": {
+    "title": "AI and software ready to sell more in 30 days",
+    "subtitle": "Automate processes, optimize conversions, and scale your business with cutting-edge technology. Designed for automotive, retail, and health.",
+    "cta_demo": "Request Demo",
+    "cta_simulator": "Try Simulator"
+  },
+  "contactForm": {
+    "name": "Name",
+    "namePlaceholder": "Your full name",
+    "email": "Email",
+    "emailPlaceholder": "you@email.com",
+    "phone": "Phone (Optional)",
+    "message": "Message",
+    "messagePlaceholder": "Tell us how we can help you...",
+    "submit": "Send Message",
+    "success": "Message sent! We will contact you shortly.",
+    "error": "Error sending message. Please try again."
+  },
+  "leadForm": {
+    "name": "Name",
+    "phone": "Phone",
+    "note": "Note (Optional)",
+    "submit": "Request Information",
+    "success": "Thank you! A specialist will be in touch.",
+    "error": "There was a problem. Please try again."
+  },
+  "validation": {
+    "name_required": "Please enter your name",
+    "email_required": "Email is required",
+    "email_invalid": "Please enter a valid email",
+    "message_required": "Message cannot be empty",
+    "message_min": "Please be more specific (min. 10 characters)"
+  },
+  "chatbot": {
+    "title": "AI Assistant",
+    "greeting": "Hello! I'm the Smart Industries virtual assistant. How can I help you today?",
+    "placeholder": "Type your question...",
+    "typing": "Typing...",
+    "error": "Sorry, I'm having trouble connecting right now. Please try again later."
+  },
+  "ai_lab": {
+    "title": "AI Lab",
+    "description": "Experiment with our state-of-the-art generative AI tools.",
+    "image_generation": {
+      "tab_title": "Image Generation",
+      "title": "AI Image Generator",
+      "description": "Describe the image you want to create. Be as detailed as you like.",
+      "placeholder": "e.g., An astronaut riding a horse on Mars, photorealistic.",
+      "button": "Generate",
+      "generating": "Generating..."
+    },
+    "image_editor": {
+      "tab_title": "Image Editor",
+      "title": "AI Image Editor",
+      "description": "Upload an image and tell the AI how you want to edit it.",
+      "upload_prompt": "Click to upload or drag & drop an image",
+      "edit_placeholder": "e.g., Add a retro filter, change the sky to a sunset.",
+      "button": "Edit",
+      "editing": "Editing..."
+    },
+    "video_generation": {
+      "tab_title": "Video Generation",
+      "title": "AI Video Generator",
+      "description": "Upload a starting image and describe the scene to generate a short video.",
+      "upload_prompt": "Upload an image to start",
+      "prompt_placeholder": "e.g., A neon hologram of a cat driving at top speed.",
+      "aspect_ratio": "Aspect Ratio",
+      "button": "Generate Video",
+      "generating": "Generating video...",
+      "api_key_prompt": "Video generation requires a project API Key with billing enabled.",
+      "select_api_key_button": "Select API Key",
+      "billing_link_text": "Learn more about billing here.",
+      "generating_message": "The process can take several minutes. Please be patient!",
+      "status_checking": "Checking status..."
+    },
+    "live_conversation": {
+      "tab_title": "Live Conversation",
+      "title": "Live AI Conversation",
+      "description": "Talk directly with our AI assistant in real-time. Press 'Start' and speak into your microphone.",
+      "start_button": "Start Conversation",
+      "stop_button": "Stop Conversation",
+      "status_listening": "Listening...",
+      "status_connecting": "Connecting...",
+      "status_error": "Connection error."
+    },
+    "grounded_search": {
+      "tab_title": "Smart Search",
+      "title": "Grounded Search",
+      "description": "Ask questions about current events or nearby places to get accurate, up-to-date answers.",
+      "placeholder": "Who won the last Champions League tournament?",
+      "button": "Search",
+      "searching": "Searching...",
+      "use_location": "Use my current location for local results",
+      "sources": "Sources:"
+    },
+    "common": {
+      "error_title": "Error",
+      "error_message": "Something went wrong. Please try again."
+    }
+  }
+}
