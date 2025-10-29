@@ -1,0 +1,38 @@
+[
+  {
+    "id": "prod-01",
+    "name": "SimpliCar",
+    "description": "CRM todo en uno para concesionarios de autos. Gestiona leads, ventas, y post-venta.",
+    "type": "SaaS"
+  },
+  {
+    "id": "prod-02",
+    "name": "JoinZenter",
+    "description": "Plataforma de fidelización de clientes para retail y servicios. Crea y gestiona programas de lealtad.",
+    "type": "SaaS"
+  },
+  {
+    "id": "prod-03",
+    "name": "SaaS Resto",
+    "description": "Solución integral para restaurantes. Menú digital, toma de pedidos, y gestión de mesas.",
+    "type": "SaaS"
+  },
+  {
+    "id": "prod-04",
+    "name": "Serena",
+    "description": "Agente IA de atención al cliente especializada en agendar citas y responder preguntas frecuentes.",
+    "type": "Agente"
+  },
+  {
+    "id": "prod-05",
+    "name": "LeoFit",
+    "description": "Asistente virtual para gimnasios y centros de fitness. Gestiona inscripciones y horarios.",
+    "type": "Agente"
+  },
+  {
+    "id": "prod-06",
+    "name": "Anna",
+    "description": "Agente IA para el sector inmobiliario que califica leads y agenda visitas a propiedades.",
+    "type": "Agente"
+  }
+]

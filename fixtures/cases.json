@@ -1,0 +1,32 @@
+[
+  {
+    "id": "case-01",
+    "title": "Optimización de Ventas en Concesionario",
+    "description": "Implementación de SimpliCar CRM que resultó en un aumento del 25% en la tasa de cierre de ventas en 60 días.",
+    "vertical": "Automotriz"
+  },
+  {
+    "id": "case-02",
+    "title": "Programa de Lealtad para Retail",
+    "description": "Despliegue de JoinZenter para una cadena de tiendas, logrando un 40% de retención de clientes nuevos.",
+    "vertical": "Retail"
+  },
+  {
+    "id": "case-03",
+    "title": "Gestión Eficiente de Turnos Médicos",
+    "description": "ClinicFlow redujo el ausentismo en un 30% gracias a recordatorios automáticos y reprogramación sencilla.",
+    "vertical": "Salud"
+  },
+  {
+    "id": "case-04",
+    "title": "Simulador de Créditos Online",
+    "description": "Aumento del 60% en leads calificados para financiación de vehículos a través del simulador web.",
+    "vertical": "Automotriz"
+  },
+  {
+    "id": "case-05",
+    "title": "Digitalización de Menú en Restaurante",
+    "description": "SaaS Resto agilizó los pedidos y aumentó el ticket promedio en un 15% con su sistema de menú QR.",
+    "vertical": "Restaurantes"
+  }
+]
